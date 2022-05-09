@@ -14,6 +14,6 @@ vs코드와 협업 환경을 위하여 git과 gitgub를 사용하여 작업이 �
 한동대학교 전산전자공학부 심정훈 및 박경륜이 프로젝트에 참여
 
 > ## 프로젝트 함수 설명 및 결과 이미지
-
+* [함수 설명 및 결과](https://github.com/ossTeamPR/mini_project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%95%A8%EC%88%98-%EC%84%A4%EB%AA%85-%EB%B0%8F-%EA%B2%B0%EA%B3%BC-%EC%9D%B4%EB%AF%B8%EC%A7%80)
 
 ![Alt text](https://cdn.pixabay.com/photo/2016/11/29/09/00/doughnuts-1868573_960_720.jpg)
